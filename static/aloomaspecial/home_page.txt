@@ -1,0 +1,46 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: large; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">1. How quickly can Porta Porty Rental deliver a restroom trailer in North Carolina, Michigan, and the entire USA?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We typically deliver trailers within 24–48 hours, depending on demand and location.</p>
+                <h4 class="template4 palooma" style="font-size:medium;">2. Are the portable toilets sanitized regularly?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes. We provide scheduled cleaning and pump-outs for all units, including long-term rentals.</p>
+                <h4 class="template4 palooma" style="font-size:medium;">3. Do you offer accessible porta potties for public events in Illinois, Ohio, Pennsylvania, and the entire USA?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely — we have wheelchair-accessible units with ramps, handrails, and accessible interiors.</p>
+                <h4 class="template4 palooma" style="font-size:medium;">4. What is the cost for a waterless urinal unit in Florida, New York, and the entire USA?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our quotes depend on duration and quantity, but waterless urinals are often a cost-efficient solution for high-traffic venues.</p>
+                <h4 class="template4 palooma" style="font-size:medium;">5. Can I rent double-stall toilets for long renovation work in California, Texas, Illinois, and the entire USA?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, our double-stall units are perfect for multi-week or multi-month building projects.</p>
+                <div class="callalooma mx-auto"><a href="tel:href="tel:888-341-5226">Click Here To Call Us (888) 341-5226</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
